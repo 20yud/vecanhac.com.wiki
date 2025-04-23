@@ -1,0 +1,1 @@
+Chào mừng đến với Wiki của dự án VeCanNhac.com – nền tảng đặt vé ca nhạc trực tuyến, giúp người dùng dễ dàng tìm kiếm, chọn chỗ ngồi và thanh toán vé tham dự các sự kiện âm nhạc.
